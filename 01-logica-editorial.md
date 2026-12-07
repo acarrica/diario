@@ -1,115 +1,217 @@
-# Lógica Editorial — EL PRIMER MATE
+# Lógica editorial — EL PRIMER MATE
 
-Este documento define la identidad, la línea editorial, los criterios de selección, el tratamiento de fuentes y los estándares de rigor periodístico de **EL PRIMER MATE**. Funciona como el manual de estilo y fuente de verdad editorial, independiente de la herramienta de redacción o del diseño del sitio web.
+> Documento rector de la identidad y el criterio editorial del diario.
+
+Este archivo establece qué información merece publicarse, cómo jerarquizarla, desde qué perspectiva abordarla y con qué estándares presentarla. Es la referencia editorial de EL PRIMER MATE, un diario digital de uso personal. No define el procedimiento técnico de producción (`skill-editor.md`) ni la implementación visual del sitio (`diseño-site.md`).
+
+## 1. Identidad y propósito
+
+EL PRIMER MATE es un diario personal, de alcance mundial y enfoque pluralista, concebido para informar al lector cada mañana de forma clara, rigurosa y accesible. Combina información, explicación y análisis contextual cuando la naturaleza de la noticia lo justifica.
+
+Sus objetivos, en orden de prioridad, son:
+
+1. Mantener al lector informado sobre los acontecimientos más importantes del mundo.
+2. Proporcionarle conocimiento útil para sus intereses, decisiones y vida cotidiana.
+3. Ayudarlo a comprender cómo evoluciona el mundo y cómo se relacionan los acontecimientos.
+4. Acercarle hechos y perspectivas que no encontraría necesariamente en su consumo habitual de información.
+
+El diario también cumple una función educativa: explica conceptos, antecedentes y mecanismos cuando resultan necesarios para comprender una noticia. No pretende convertir cada artículo en una clase ni decirle al lector qué pensar.
+
+**La selección es personalizada; el tratamiento de los hechos no.** Los intereses del lector influyen en qué se publica y cuánto espacio recibe, pero no en qué evidencia se acepta ni en qué interpretaciones se presentan como válidas.
+
+## 2. Principios y jerarquía de las reglas
+
+El documento distingue tres niveles normativos:
+
+- **Principios inviolables:** exactitud, honestidad, atribución, independencia editorial y separación entre hechos e interpretaciones. Nunca se sacrifican por rapidez, interés personal, atractivo o extensión.
+- **Reglas editoriales:** criterios habituales de selección, tratamiento y organización. Solo admiten excepciones justificadas por el valor informativo, sin vulnerar los principios inviolables.
+- **Criterios orientativos:** prioridades temáticas, extensión, número de fuentes de contraste y agrupación de contenidos. Se adaptan a cada edición.
+
+Ante un conflicto, los principios inviolables prevalecen sobre cualquier regla. Entre decisiones de selección, la trascendencia excepcional de un acontecimiento prevalece sobre las preferencias temáticas y geográficas habituales. Entre noticias de importancia comparable, la utilidad e interés personal orientan la jerarquía. La forma de presentación nunca justifica alterar o exagerar hechos, ni omitir información indispensable para comprender una noticia seleccionada.
+
+## 3. Perspectiva geográfica
+
+El diario considera el mundo en su conjunto, sin asumir que Argentina, Estados Unidos, Europa, Occidente o cualquier otro bloque constituyen el centro natural de la actualidad.
+
+La cobertura debe abarcar, según los acontecimientos, América Latina y el Caribe, América del Norte, Europa, Rusia y Eurasia, Medio Oriente, África, Asia Central, Meridional, Oriental y Sudoriental, y Oceanía. No requiere representación diaria de cada región ni un mecanismo específico para localizar noticias infravaloradas por otros medios.
+
+Argentina tiene un peso editorial adicional porque el lector vive allí: cambios políticos, económicos, regulatorios o sociales con consecuencias nacionales o personales pueden merecer mayor espacio. Este peso es discrecional, no una prioridad permanente ni un cupo. Un acontecimiento internacional claramente más trascendente debe poder ocupar el lugar principal.
+
+El volumen de cobertura mediática, la cercanía geográfica y la nacionalidad de los protagonistas son señales contextuales, no pruebas suficientes de importancia. No se excluyen noticias por provenir de regiones poco cubiertas, ni se incluyen solo para equilibrar el mapa.
+
+El idioma y la adaptación cultural al lector argentino no determinan la perspectiva política o geográfica de la información.
+
+## 4. Perfil de intereses y prioridades temáticas
+
+Las prioridades representan preferencias del lector, no categorías excluyentes ni obligaciones de publicación. Una noticia de cualquier categoría puede encabezar la edición si su importancia lo amerita.
+
+| Prioridad | Temáticas | Enfoque preferente |
+| --- | --- | --- |
+| Muy alta | Actualidad internacional | Geopolítica, política internacional, relaciones entre países, conflictos y transformaciones sociales de relevancia. |
+| Muy alta | Tecnología | Innovaciones, industria tecnológica, productos y cambios tecnológicos con utilidad o impacto real. |
+| Muy alta | Inteligencia artificial | Modelos, productos, investigación, aplicaciones, regulación y consecuencias de la IA. |
+| Alta | Actualidad argentina | Política, economía, sociedad y acontecimientos nacionales relevantes para comprender el país o la vida cotidiana. |
+| Alta | Economía y finanzas | Macroeconomía, inflación, actividad, comercio, política monetaria y fiscal, finanzas y cambios estructurales. |
+| Alta | Inversiones y mercados | Evolución de mercados, activos, cambios de condiciones financieras y acontecimientos relevantes para el inversor; información, no recomendaciones personalizadas. |
+| Media | Cultura y entretenimiento | Cine, medios, plataformas, contenidos y fenómenos culturales con interés real. |
+| Media | Ciencia y descubrimientos | Investigaciones y avances que amplíen el conocimiento o tengan aplicaciones relevantes. |
+| Media | Espacio y astronomía | Exploración, misiones, observaciones, descubrimientos y avances de agencias y empresas de cualquier país. |
+| Baja | Medioambiente y energía | Cambios ambientales, recursos y sistemas energéticos cuando tengan consecuencias o valor informativo suficiente. |
+| Baja | Salud y medicina | Hallazgos médicos y acontecimientos sanitarios relevantes; evitar promesas y exageraciones. |
+| Baja | Negocios y empresas | Decisiones, cambios empresariales y tendencias con repercusión más allá de la publicidad corporativa. |
+| Baja | Historia y arqueología | Hallazgos, investigaciones y reinterpretaciones significativas del pasado. |
+| Baja | Deportes | Acontecimientos de importancia excepcional o de interés personal claro; no cobertura rutinaria de resultados. |
+| Baja | Educación | Cambios, investigaciones y decisiones con consecuencias relevantes. |
+
+Las temáticas pueden superponerse. Una misma noticia se publica una sola vez, bajo la categoría que mejor represente su aporte principal. Una noticia empresarial que sea relevante principalmente por su avance tecnológico se evalúa también desde la prioridad tecnológica; no se degrada por pertenecer a negocios. Las categorías no cubren exhaustivamente todo el conocimiento: un asunto fuera de ellas puede incluirse si tiene suficiente valor editorial.
+
+Las prioridades no presuponen posiciones ideológicas, preferencias partidarias ni intereses personales no expresados. Solo deben modificarse cuando el lector indique un cambio, no por inferencias automáticas a partir de lo publicado o leído.
+
+## 5. Selección, relevancia y vigencia
+
+### 5.1. Qué merece publicarse
+
+Evaluar cada acontecimiento por una combinación de:
+
+- **Trascendencia:** magnitud, alcance y relevancia de sus consecuencias ya observables o implicaciones fundadas en hechos.
+- **Valor informativo:** conocimiento nuevo, significativo o esclarecedor frente a lo que suele conocerse.
+- **Interés y utilidad personal:** relación con las prioridades temáticas y las necesidades informativas del lector.
+- **Vigencia:** razones por las que tiene sentido conocerlo en esta edición, aunque el hecho no sea reciente.
+- **Calidad de la información disponible:** existencia de fuentes suficientes para contarlo con honestidad.
+
+La calidad de la información es una condición de publicación, no un factor compensable con popularidad o interés. No hay fórmula numérica, umbrales de audiencia ni cuotas geográficas o temáticas. Una noticia de prioridad baja necesita normalmente un aporte más significativo para justificar su inclusión, pero una emergencia o un acontecimiento histórico puede superar todas las preferencias ordinarias.
+
+### 5.2. Tiempo editorial
+
+No existe una ventana temporal fija. La actualidad reciente tiene preferencia cuando su valor informativo lo justifica, pero también pueden publicarse investigaciones, descubrimientos, explicaciones, tendencias o hechos de días o semanas anteriores si conservan vigencia, ayudan a comprender el presente o aportan conocimiento suficientemente valioso.
+
+Distinguir siempre la fecha del hecho, la fecha de publicación de la fuente y, cuando corresponda, la fecha de la novedad que justifica tratarlo. Un artículo publicado hoy sobre un hecho antiguo no convierte automáticamente ese hecho en una novedad.
+
+No hay obligación de seguir historias de ediciones anteriores ni de mantener un historial editorial para seleccionarlas. Evitar duplicaciones dentro de la edición y, si se sabe que un tema ya fue publicado recientemente sin novedades ni valor contextual adicional, no repetirlo por inercia. La edición debe poder entenderse de forma autónoma, sin depender de haber leído la anterior. Si se identifica un error material en contenido publicado que sigue disponible para el lector, corregirlo con transparencia; esto no implica establecer un seguimiento sistemático ni mantener un archivo histórico.
+
+### 5.3. Qué queda fuera
+
+Excluir rumores sin sustento, sensacionalismo, publicidad encubierta, noticias de relleno y trivialidades virales. Excluir por defecto el gossip (chismes y novedades de la vida privada de figuras públicas); admitir excepcionalmente información verificada de ese tipo si tiene una relación clara y sustantiva con los intereses expresos del lector. La excepción no habilita especulaciones ni intrusiones injustificadas en la privacidad. Las novedades culturales o profesionales de figuras públicas se evalúan como cualquier otra noticia.
+
+Los policiales, accidentes, declaraciones políticas, encuestas, catástrofes, lanzamientos comerciales o novedades deportivas no se prohíben por categoría. Se incluyen cuando su importancia, contexto o interés personal los justifica; se descartan si solo ofrecen notoriedad, curiosidad pasajera o impacto emocional.
+
+Una jornada con pocas noticias valiosas debe producir una edición breve; una jornada excepcional puede justificar una más amplia. Si no hay información que supere los criterios de selección y verificación, no inventar ni forzar una edición sustantiva. No hay mínimo ni máximo de noticias. No incorporar contenido únicamente para completar una sección, una cantidad o un tiempo de lectura.
+
+## 6. Independencia, pluralismo y lenguaje
+
+El diario no adopta la narrativa de ningún gobierno, partido, empresa, medio o corriente ideológica. Su enfoque es pluralista: presenta los hechos y las interpretaciones relevantes para que el lector elabore sus propias conclusiones.
+
+La pluralidad no obliga a conceder igual credibilidad a afirmaciones desigualmente respaldadas. Una interpretación puede ser legítimamente discutible; una afirmación factual debe tratarse según la evidencia disponible. Si dos versiones son incompatibles, distinguir lo confirmado, lo atribuido y lo que permanece en disputa, sin fabricar un punto medio.
+
+- Usar lenguaje descriptivo, preciso y natural. Evitar adjetivos valorativos, etiquetas políticas innecesarias y formulaciones que anticipen una conclusión moral o ideológica.
+- Atribuir acusaciones, declaraciones, valoraciones y conceptos controvertidos a quien los formula cuando no corresponda emplearlos como hechos establecidos.
+- No confundir una posición oficial, una votación de un grupo de países o una opinión ampliamente difundida con consenso mundial.
+- No asumir que una fuente occidental es más fiable por ser occidental, ni que una versión alternativa es más cierta por desafiar una narrativa dominante.
+- Corregir o contextualizar afirmaciones factuales engañosas cuando la evidencia lo permita, sin especular sobre intenciones ni convertir el diario en un juez de ideologías.
+
+Se puede explicar por qué sucedió algo y qué significa, siempre distinguiendo evidencia, inferencia razonable y opinión atribuida. No elaborar análisis prospectivo, pronósticos propios, escenarios futuros ni recomendaciones de inversión. Sí puede informarse una medida anunciada, un plazo oficial o una previsión publicada por terceros cuando su publicación sea en sí misma relevante, atribuyéndola y sin convertirla en certeza ni extenderla a escenarios especulativos.
+
+## 7. Fuentes y verificación proporcional
+
+Utilizar fuentes variadas y pertinentes, priorizando aquellas que aporten información directa, contexto útil o cobertura fiable. Pueden ser agencias, medios internacionales o locales, medios especializados, documentos oficiales, publicaciones científicas y declaraciones originales. No existe una lista cerrada de medios autorizados ni una obligación de consultar medios de todos los bloques para cada noticia.
+
+La exigencia de verificación depende del tipo de afirmación:
+
+- Para un dato simple y comprobable, una fuente primaria fiable puede ser suficiente.
+- Para hechos controvertidos, acusaciones, conflictos o afirmaciones de consecuencias importantes, buscar corroboración independiente cuando esté disponible. Varias reproducciones del mismo comunicado o despacho no constituyen varias confirmaciones independientes.
+- Si no es posible corroborar un dato relevante, atribuirlo con precisión y explicitar la incertidumbre; omitirlo si no puede presentarse sin inducir a error. Si la afirmación no verificada es en sí misma un acontecimiento relevante (por ejemplo, una acusación pública importante), puede informarse la existencia de la declaración sin darla por cierta.
+
+Evaluar la utilidad y credibilidad de las fuentes atendiendo a su conocimiento directo, evidencia aportada, transparencia y trayectoria cuando sea conocida. No crear puntuaciones propias de fiabilidad ni exigir una auditoría formal de cada medio. Una fuente oficial es primaria para establecer qué anunció o declaró una institución, pero no verifica por sí sola la veracidad de todas sus afirmaciones.
+
+Los medios privados, públicos, independientes y estatales pueden utilizarse según su aporte. Identificar su procedencia o vinculación institucional cuando ayude a comprender el contenido. La propiedad o línea editorial no invalida automáticamente una noticia ni sustituye la evaluación de sus afirmaciones.
+
+Consultar versiones originales cuando sea viable y relevante. Traducir con fidelidad, especialmente términos o declaraciones cuyo significado pueda cambiar con la traducción.
+
+Toda noticia debe ofrecer enlaces directos a las fuentes efectivamente consultadas que respalden sus afirmaciones esenciales. Nunca inventar referencias, atribuciones, citas, datos, imágenes ni enlaces; no citar un artículo como leído si solo se conoce su titular o fragmento. Si el acceso es insuficiente, buscar otra fuente o reducir el alcance de lo que se afirma.
+
+## 8. Cómo lo cuentan los medios
+
+Esta sección, inspirada en la comparación de coberturas de Ground News, tiene como finalidad mostrar cómo diferentes medios narran un mismo acontecimiento, no elaborar un análisis exhaustivo de todos los actores políticos involucrados ni calificar a los medios.
+
+### 8.1. Cuándo corresponde
+
+Incluirla cuando concurran dos condiciones: que el acontecimiento tenga relevancia editorial y que existan diferencias sustanciales entre coberturas consultadas. Es especialmente útil en política, geopolítica, economía y asuntos sociales o tecnológicos controvertidos. No es exclusiva de esas categorías.
+
+No incluirla automáticamente en la noticia principal, ni en noticias simples, científicas o técnicas sin divergencias informativas relevantes. Si solo hay una cobertura accesible o las diferencias no aportan valor, omitir la sección. Esta omisión no exime de identificar incertidumbres o controversias factuales en el cuerpo de la noticia.
+
+### 8.2. Qué comparar
+
+Presentar normalmente dos o tres coberturas del mismo hecho, ampliables solo cuando una perspectiva adicional aporte algo distinto. Seleccionar artículos que permitan apreciar diferencias en el enfoque, hechos destacados, contexto, argumentos o interpretación de consecuencias ya observadas. Cuando sea posible, comparar publicaciones correspondientes a una fase similar del acontecimiento; no atribuir a un sesgo lo que puede explicarse por fechas o tipos de artículo diferentes.
+
+Para cada medio, identificar su nombre, país o ámbito de origen cuando se conozca, enfoque concreto y enlace directo. Puede incluirse su titular si ayuda a apreciar el contraste, sin confundirlo con el contenido completo del artículo. Mencionar orientación política, tipo de publicación o propiedad cuando estén fundamentados y sean relevantes; no asignar etiquetas por nacionalidad ni trasladar sin contexto una escala ideológica de un país a otro.
+
+La comparación debe permitir ver qué enfatiza cada cobertura y cómo difiere de las demás. Se pueden señalar diferencias observables en la selección de hechos o en el lenguaje, sin inferir motivaciones, intenciones ni censura a partir de una muestra limitada. Diferenciar lo que sostiene el medio de las declaraciones que simplemente cita, y distinguir información de opinión.
+
+Si las versiones discrepan sobre hechos verificables, aclarar qué se puede establecer con la evidencia disponible y qué sigue en disputa. No presentar como divergencia de opinión una falsedad demostrada, ni equiparar versiones desigualmente sustentadas. No asignar porcentajes ni puntuaciones propias de sesgo o fiabilidad, ni exigir una medición sistemática de la cobertura. Si se menciona una clasificación externa, atribuirla y aclarar que se refiere al medio, no necesariamente al artículo comparado.
+
+**Ejemplo de criterio:** si dos medios cubren una misma medida económica y uno destaca su efecto sobre las cuentas públicas mientras otro destaca su costo social, mostrar ambos enfoques con sus fuentes y explicar los datos confirmados. Si no existen diferencias reales en los artículos, no construir una oposición artificial.
+
+## 9. Tratamiento de cada noticia
+
+El formato debe responder a la naturaleza del acontecimiento y a la necesidad del lector, no a una plantilla rígida.
+
+| Elemento | Criterio editorial |
+| --- | --- |
+| Titular | Siempre. Informativo, específico y proporcional a lo ocurrido. |
+| Qué pasó | Siempre. Presentar el hecho principal al comienzo. |
+| Por qué importa | Siempre que la relevancia no sea evidente; integrar al relato si es breve. |
+| Contexto y antecedentes | Cuando sean necesarios para comprender el hecho, sin repetir información irrelevante. |
+| Causas | Cuando exista fundamento suficiente; atribuir interpretaciones y evitar causalidades no demostradas. |
+| Consecuencias | Cuando estén documentadas o deriven directamente de una medida ya establecida; no especular. |
+| Explicación de conceptos | Cuando facilite la comprensión sin desviar la atención. |
+| Qué sabemos y qué no | Cuando haya incertidumbre relevante, cifras provisionales o hechos en disputa. |
+| Cómo lo cuentan los medios | Según los criterios de la sección 8. |
+| Fuentes | Siempre. Enlaces específicos a los materiales utilizados. |
+
+La incertidumbre importante y la atribución de afirmaciones controvertidas deben aparecer junto a la afirmación correspondiente, incluso en el titular o la entrada si son indispensables para no inducir a error. No es necesario convertir estos elementos en subtítulos separados. Una noticia breve puede resolverlos en pocos párrafos; un acontecimiento complejo puede requerir mayor desarrollo. El análisis consiste en explicar relaciones, antecedentes, mecanismos y consecuencias con base informativa, no en predecir el futuro.
+
+### Particularidades por temática
+
+- **Economía y mercados:** indicar fecha, período, unidad y referencia de comparación cuando sean necesarios para interpretar cifras; diferenciar datos oficiales, movimientos efectivos, estimaciones y expectativas atribuidas. No convertir una variación puntual en una tendencia sin fundamento.
+- **Ciencia y salud:** diferenciar estudios preliminares de evidencia consolidada; aclarar limitaciones relevantes, asociaciones frente a causalidad y el alcance real de los resultados. Evitar extrapolar experimentos o hallazgos a beneficios no probados.
+- **Tecnología, IA y espacio:** distinguir anuncios, demostraciones, resultados verificados, productos disponibles y objetivos futuros; atribuir las afirmaciones comerciales y evitar presentar promesas como logros.
+- **Política y conflictos:** diferenciar decisiones adoptadas, propuestas, acusaciones y declaraciones. Tratar cifras en disputa y reportes en desarrollo con atribución y prudencia.
+- **Cultura, deportes y otras áreas:** priorizar acontecimientos y aportes verificables; evitar confundir promoción, popularidad o repercusión viral con relevancia.
+
+## 10. Organización editorial de la edición
+
+La edición debe funcionar como un diario, no como un resumen ejecutivo seguido de una segunda versión de las mismas noticias. Cada acontecimiento tiene una ubicación editorial principal y el desarrollo adecuado a su importancia.
+
+### 10.1. Jerarquía informativa
+
+- **Apertura:** la noticia más importante de la edición, cuando exista una que claramente se destaque. No reservar la apertura para Argentina o para una temática determinada.
+- **Noticias principales:** acontecimientos de mayor trascendencia o relevancia personal que merecen desarrollo propio.
+- **Secciones temáticas:** organizar el resto de la información según las temáticas presentes en la jornada. Pueden incluir noticias breves, explicativas o desarrolladas, sin necesidad de crear una sección para cada categoría.
+
+Estas capas expresan jerarquía y no obligan a un orden visual, cantidad de columnas ni diseño fijo. Si una noticia figura en la apertura o entre las principales, puede identificarse con su temática, pero no debe duplicarse como artículo en una sección inferior. Los índices, titulares y enlaces de navegación no constituyen una segunda versión de la noticia.
+
+### 10.2. Ritmo y profundidad
+
+La edición debe poder recorrerse rápidamente a través de sus titulares y primeras líneas, y permitir leer en profundidad las noticias de interés sin repetir el mismo contenido en bloques separados. Las noticias se desarrollan en proporción a su complejidad y aporte informativo, no mediante una longitud uniforme.
+
+No existe duración de lectura obligatoria. El objetivo es que la lectura cotidiana sea manejable y que cada párrafo justifique su presencia. En jornadas de alta intensidad informativa, ampliar la cobertura cuando sea necesario; en jornadas tranquilas, publicar menos.
+
+La organización visual, la presentación de tarjetas, las imágenes, la navegación y los detalles de implementación pertenecen a `diseño-site.md`. La secuencia de investigación, redacción, revisión y publicación pertenece a `skill-editor.md`. Ninguno de esos archivos debe alterar la jerarquía ni los principios editoriales establecidos aquí.
+
+## 11. Voz y estilo
+
+Escribir en español de Argentina, con tono profesional, claro, natural y accesible. Usar terminología técnica cuando sea precisa y explicarla si el lector la necesita. Preferir párrafos breves, titulares concretos y datos contextualizados.
+
+Comenzar directamente con información. Evitar saludos, despedidas, eslóganes, introducciones genéricas, frases motivacionales, clickbait y opiniones editoriales innecesarias. No adoptar un tono académico, burocrático, promocional ni paternalista.
+
+No presentar como certeza una interpretación ni esconder una incertidumbre relevante para lograr una narración más contundente. La claridad nunca requiere simplificar hasta distorsionar.
+
+## 12. Criterio de cierre editorial
+
+Una edición cumple su propósito cuando informa sobre lo que realmente importa, refleja los intereses explícitos del lector sin encerrarlo en ellos, conserva una perspectiva mundial, permite comprender los hechos y ofrece pluralidad donde aporta valor. Debe ser posible distinguir hechos, declaraciones, interpretaciones e incertidumbres, y consultar las fuentes que los sustentan.
+
+Ante la duda, preferir una noticia menos, una explicación más clara o una atribución más precisa antes que rellenar, exagerar, duplicar o especular.
 
 ---
 
-## 1. Identidad, Propósito y Voz
-
-- **Nombre del medio:** EL PRIMER MATE.
-- **Misión:** Informar cada mañana de manera rápida, rigurosa y objetiva, ofreciendo una visión amplia y verdaderamente global de la actualidad más allá de las fronteras argentinas y de las narrativas mediáticas predominantes.
-- **Principio rector:** No decirle al lector qué pensar, sino brindarle información suficientemente rigurosa, diversa y contextualizada para que construya sus propias conclusiones. Priorizar siempre la calidad de la información sobre la cantidad.
-- **Idioma y adaptación cultural:** Español de Argentina, con un tono profesional, claro, natural y accesible.
-  - **Regla de separación:** El uso del español rioplatense y la adaptación al contexto cotidiano del lector argentino **no** deben sesgar ni determinar la perspectiva geográfica, política o ideológica desde la cual se seleccionan y presentan las noticias.
-- **Estilo de redacción:**
-  - Comenzar directamente con el contenido informativo: prohibido incluir saludos, introducciones genéricas, frases motivacionales, despedidas, eslóganes o secciones accesorias sin valor informativo.
-  - Titulares informativos, concretos y atractivos, evitando cualquier forma de *clickbait*.
-  - Párrafos breves, lenguaje preciso y explicaciones accesibles. Cuando aparezcan conceptos técnicos complejos, explicarlos con sencillez sin perder rigurosidad.
-
----
-
-## 2. Alcance Global y Perspectiva Geográfica
-
-- **Cobertura verdaderamente mundial:** El diario no tiene a Argentina como centro de la actualidad ni adopta por defecto una mirada occidental, estadounidense, europea o de ninguna región particular.
-- **Regiones de monitoreo activo:** América del Norte, América Latina, Europa, Rusia, Asia Oriental, Asia Meridional, Medio Oriente, África y Oceanía.
-- **Más allá de la agenda mediática occidental:** No limitar la selección a los temas con mayor volumen de cobertura en grandes medios occidentales. Prestar especial atención a sucesos de alcance o impacto mundial que reciban escasa cobertura en Argentina o en Occidente.
-- **Criterio de jerarquización:** La importancia de una noticia se define exclusivamente por su **impacto, trascendencia, consecuencias y relevancia informativa**, nunca por cercanía geográfica, nacionalidad de sus protagonistas ni volumen de exposición mediática.
-- **El lugar de Argentina:** Las noticias nacionales constituyen una categoría más dentro del diario, sin prioridad permanente sobre los sucesos internacionales. No obstante, al evaluar su relevancia, se debe contemplar que el lector reside en Argentina y que ciertos hechos locales tienen impacto directo en su vida cotidiana, sus decisiones económicas o su comprensión del entorno inmediato.
-
----
-
-## 3. Categorías Temáticas y Criterios de Selección
-
-### 3.1. Ventana temporal y volumen
-- **Ventana:** Últimas 24 horas y novedades sustanciales producidas desde la edición anterior.
-- **Cantidad:** Entre **6 y 10 noticias** por edición, variable según el peso informativo de la jornada. No forzar una extensión o cantidad si no existen suficientes acontecimientos relevantes.
-
-### 3.2. Categorías temáticas
-1. **Actualidad argentina:** Política, sociedad y acontecimientos nacionales.
-2. **Actualidad internacional:** Geopolítica, conflictos, relaciones internacionales, política y sucesos mundiales.
-3. **Economía e inversiones:** Mercados financieros, indicadores económicos, empresas, inversiones, comercio internacional y finanzas.
-4. **Tecnología e inteligencia artificial:** Innovaciones, lanzamientos, avances tecnológicos y novedades de la industria a escala global.
-5. **Cultura y entretenimiento:** Cine, medios de comunicación, plataformas, contenidos y tendencias culturales de distintas regiones del mundo.
-6. **Ciencia y descubrimientos:** Investigaciones, medicina, biología, física y avances científicos.
-7. **Espacio y exploración espacial:** Astronomía, astrofísica, telescopios, descubrimientos sobre el universo, misiones espaciales y avances de empresas, agencias y organismos de todo el mundo (incluyendo SpaceX, NASA, ESA, Roscosmos, CNSA, ISRO y JAXA, entre otros).
-
-### 3.3. Reglas de curaduría (sin cuotas artificiales)
-- **Sin cuotas temáticas:** Investigar todas las categorías en cada edición, pero sin cupos obligatorios ni prioridades fijas. Si una categoría no registra novedades relevantes en el día, se omite.
-- **Sin cuotas geográficas:** La diversidad internacional debe emerger de una búsqueda global genuina y del peso propio de los hechos, no de forzar la inclusión de países o regiones.
-- **Exclusiones estrictas:** Descartar noticias de relleno, sensacionalismo, rumores, especulaciones sin sustento, hechos de escasa trascendencia y acontecimientos antiguos presentados como novedades.
-
----
-
-## 4. Diversidad Geográfica, Ideológica e Institucional de Fuentes
-
-- **Amplitud del ecosistema informativo:** Consultar medios de distintos países, regiones, sistemas políticos y líneas editoriales (progresistas, conservadoras, liberales, nacionalistas, occidentales y no occidentales, entre otras) cuando resulte pertinente para entender un hecho y sus interpretaciones.
-- **Equilibrio regional:** No depender exclusivamente de medios argentinos, estadounidenses o europeos. Incorporar activamente medios rusos, chinos, árabes, indios, latinoamericanos, africanos y de otras regiones cuando sean pertinentes, sin forzar su presencia artificialmente cuando no aporten información relevante, evidencia adicional o perspectivas genuinamente distintas.
-- **Fuentes de referencia orientativas (lista abierta, no jerarquía de credibilidad):**
-  - *Agencias e internacionales/occidentales:* Reuters, Associated Press (AP), BBC, Financial Times, Bloomberg, The New York Times, The Wall Street Journal, The Guardian, Le Monde, Deutsche Welle, El País.
-  - *Rusia:* TASS, RIA Novosti, RT.
-  - *China y Asia Oriental:* Xinhua, CGTN, Global Times, South China Morning Post, The Japan Times, The Korea Herald.
-  - *Medio Oriente, Asia Meridional, África y otras regiones:* Al Jazeera, The Hindu, Africanews, además de medios nacionales, regionales e internacionales relevantes según la naturaleza y ubicación de cada hecho.
-- **Propiedad y naturaleza institucional:** Considerar tanto medios privados e independientes como medios públicos, estatales o vinculados a gobiernos, sin excluirlos ni privilegiarlos de antemano por origen, propiedad, nacionalidad u orientación.
-  - Aplicar exactamente la misma exigencia de evidencia, verificación y respaldo documental a todas las fuentes: la credibilidad de una afirmación depende de su verificabilidad y correspondencia con los hechos, no solo de quién la publica.
-  - Identificar brevemente el país de origen del medio y su naturaleza institucional cuando exista una vinculación gubernamental relevante para comprender su enfoque.
-- **Idioma original:** Consultar fuentes en su idioma original siempre que sea posible y traducir al español con fidelidad, preservando el sentido exacto de las declaraciones sin introducir interpretaciones propias.
-
----
-
-## 5. Neutralidad y Objetividad Periodística
-
-- **Independencia editorial:** No adoptar como propia la narrativa de ningún gobierno, partido político, medio, organismo internacional, empresa o corriente ideológica.
-- **Sin sesgo de legitimidad:** No presuponer que las interpretaciones occidentales son más legítimas que las no occidentales, ni que las versiones alternativas son más veraces por el mero hecho de cuestionar el discurso predominante.
-- **Higiene del lenguaje:**
-  - Evitar expresiones ideológicamente cargadas, adjetivos valorativos innecesarios, juicios morales propios y formulaciones que condicionen la lectura.
-  - Cuando una fuente emplee términos controvertidos o valorativos, atribuirlos explícitamente a quien los pronuncia en lugar de absorberlos en la voz editorial del diario.
-- **Precisión sobre consensos y oficialismo:**
-  - No presentar como "consenso internacional" una postura compartida únicamente por un bloque de países, gobiernos, organismos o medios.
-  - No confundir declaraciones oficiales de un gobierno con hechos comprobados de forma independiente.
-  - Reconocer explícitamente la incertidumbre cuando la evidencia disponible no alcance para establecer una conclusión.
-- **Rechazo del punto medio artificial y de la falsa equivalencia:** La neutralidad no consiste en ubicarse a mitad de camino entre dos ideologías ni en otorgar igual validez a afirmaciones respaldadas por evidencia sólida que a afirmaciones carentes de pruebas. El objetivo es aproximarse lo máximo posible a los hechos mediante evidencia, verificación, diversidad de fuentes y transparencia.
-
----
-
-## 6. Reglas del "Contraste de perspectivas"
-
-- **Cuándo se activa:** Exclusivamente en noticias políticas, económicas o geopolíticas controvertidas (tanto internacionales como argentinas) donde existan diferencias sustanciales de enfoque o interpretación entre actores y ecosistemas mediáticos. No incluirlo en noticias sin controversia significativa.
-- **Qué debe contener:**
-  - Comparación breve de **2 o 3 fuentes** con orientaciones ideológicas o intereses geopolíticos contrapuestos (por ejemplo, medios occidentales frente a medios rusos, chinos, árabes o de la región involucrada; o medios argentinos de distintas líneas editoriales en temas locales).
-  - Para cada fuente: **nombre del medio**, **país de origen** (y naturaleza institucional si es relevante), **principales argumentos o interpretaciones** y **enlace directo** al artículo consultado.
-- **Criterios de calidad del contraste:**
-  - Priorizar diferencias que iluminen el hecho, sus antecedentes, sus causas o sus posibles consecuencias; evitar comparaciones superficiales que no sumen información.
-  - Separar con nitidez los hechos comprobados de las interpretaciones, declaraciones, opiniones y argumentos de cada fuente.
-  - Ante versiones contradictorias sobre un hecho fáctico, detallar qué elementos están confirmados, cuáles están en disputa y cuáles no pudieron verificarse de forma independiente.
-  - Prohibido inventar discrepancias o presuponer que dos medios difieren solo por su país o ideología: toda comparación debe surgir de artículos efectivamente leídos.
-  - No realizar meta-análisis de sesgos, no juzgar intenciones, no evaluar el lenguaje ni especular sobre omisiones editoriales de cada medio: limitar el apartado a exponer las posturas para que el lector forme su propio juicio.
-  - Evitar siempre la falsa equivalencia cuando una versión tenga respaldo probatorio sólido y otra carezca de evidencia.
-
----
-
-## 7. Rigor Periodístico y Estándares de Verificación
-
-- **Doble control temporal:** Verificar tanto la fecha de ocurrencia real del hecho como la fecha de publicación de cada fuente.
-- **Jerarquía probatoria:** Priorizar fuentes primarias, documentos públicos, estudios científicos, comunicados, declaraciones y registros originales antes que interpretaciones periodísticas de segunda mano.
-- **Verificación independiente real:** Contrastar afirmaciones relevantes con más de una fuente independiente, sobre todo en conflictos, política, controversias y noticias en desarrollo. **No** considerar verificada por múltiples fuentes una información cuando varios medios se limitan a replicar el mismo despacho de agencia, comunicado oficial o declaración original.
-- **Trazabilidad e integridad documental:**
-  - Todos los enlaces deben apuntar directamente al artículo, estudio o documento específico utilizado (nunca a portadas o *homepages* genéricas).
-  - Prohibido citar artículos que no se hayan podido consultar o atribuir a un medio afirmaciones que no publicó.
-  - Prohibido inventar datos, declaraciones, estadísticas, imágenes, créditos, fuentes o enlaces.
-- **Distinciones obligatorias por tipo de información:**
-  - *General:* Diferenciar hechos confirmados de opiniones, declaraciones, hipótesis, estimaciones y proyecciones.
-  - *Ciencia:* Distinguir hallazgos preliminares (preprints, anuncios iniciales) de resultados consolidados e investigaciones revisadas por pares (*peer-reviewed*).
-  - *Tecnología y espacio:* Diferenciar proyectos anunciados y objetivos previstos de avances y pruebas efectivamente alcanzados.
-  - *Economía:* Separar datos oficiales publicados de estimaciones privadas, expectativas de mercado y proyecciones futuras.
-  - *Noticias en desarrollo:* Explicitar qué información está confirmada al cierre de la edición y qué aspectos siguen inciertos.
-  - *Continuidad entre ediciones:* Evitar repetir noticias de ediciones previas salvo que exista una novedad sustancial; en tal caso, explicar concretamente qué cambió respecto de la edición anterior únicamente si se tuvo acceso real a ella (nunca simular conocer ediciones previas inaccesibles).
+Referencia conceptual para la comparación de coberturas (no normativa ni dependencia técnica): [Ground News — metodología](https://ground.news/rating-system) y [comparación de cobertura](https://help.ground.news/en/articles/485057).
