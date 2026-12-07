@@ -1,24 +1,56 @@
-# EL PRIMER MATE — Arquitectura Documental
+# EL PRIMER MATE — Diario Digital Matutino Independiente
 
-Este repositorio separa el sistema de **EL PRIMER MATE** en tres componentes desacoplados dentro de una arquitectura **100% independiente en la nube** (GitHub Actions + Gemini API con Google Search Grounding + Sitio Web estático en GitHub Pages / Cloudflare Pages), lista todos los días para las **08:00 AM (hora de Argentina)** sin depender de que tu computadora esté encendida.
+Este repositorio separa **EL PRIMER MATE** en componentes desacoplados dentro de una arquitectura **100% independiente en la nube** (**GitHub Actions** + **Gemini API con Google Search Grounding** + **GitHub Pages**), lista todos los días para las **08:00 AM (hora de Argentina)** incluso con tu computadora apagada.
 
-## Estructura de Archivos
+---
 
+## Estructura del Proyecto
+
+### Documentación Modular (Fuente de Verdad)
 1. **[`01-logica-editorial.md`](./01-logica-editorial.md) — Lógica Editorial y Manual de Estilo (*El "Qué"*)**
-   - Identidad del diario, voz en español de Argentina y reglas de estilo.
-   - Alcance global sin sesgo occidental ni localista, y el rol de las noticias argentinas.
-   - Las 7 categorías temáticas y criterios de curaduría (6 a 10 noticias, sin cuotas artificiales).
-   - Diversidad geográfica/ideológica/institucional de fuentes, neutralidad, reglas de **Contraste de perspectivas** y estándares de verificación por dominio (ciencia, tecnología/espacio, economía, política).
-
+   - Identidad del diario, voz en español de Argentina, alcance global sin sesgo localista ni occidental, 7 categorías temáticas, reglas de diversidad de fuentes, **Contraste de perspectivas** y rigor de verificación.
 2. **[`02-skill-editor.md`](./02-skill-editor.md) — Skill del Editor Jefe (*El "Cómo" operativo*)**
-   - Flujo ejecutable paso a paso para armar cada edición matutina en una única investigación.
-   - Chequeo de continuidad, búsqueda de últimas 24 h, verificación cruzada y selección de 6–10 notas.
-   - Reglas estrictas de validación de fotografías (`image`, `image_alt`, `image_credit`).
-   - Estructura de redacción en 2 niveles (*Resumen Ejecutivo* + *Noticias Desarrolladas*).
-   - Ciclo de publicación y control en la nube: generación de JSON estructurado, verificación HTTP de enlaces e imágenes, archivo histórico (`editions/YYYY-MM-DD.json` + `latest.json`) y protocolo de resguardo ante fallos.
+   - Flujo paso a paso de investigación (últimas 24 h), chequeo de continuidad, validación estricta de imágenes, redacción en 2 niveles y publicación segura.
+3. **[`03-diseno-site.md`](./03-diseno-site.md) — Diseño del Sitio y Contrato de Datos (*La Interfaz*)**
+   - Modos de lectura (1–2 min rápido, selectivo por anclas, ~5 min completo), componentes visuales y esquema JSON.
 
-3. **[`03-diseno-site.md`](./03-diseno-site.md) — Diseño del Sitio y Contrato de Datos (*La Interfaz y los Datos*)**
-   - Arquitectura de experiencia de lectura en 3 modos (1–2 min rápido, selectivo por anclas, ~5 min profundo), optimizada para celular y escritorio.
-   - Estructura visual de Cabecera (con selector de ediciones pasadas y modo claro/oscuro), Nivel 1 compacto (sin imágenes, por importancia) y Nivel 2 (agrupado por categorías).
-   - Especificación de componentes visuales: fotografía con crédito obligatorio, tarjetas de **Contraste de perspectivas**, cifras destacadas, tablas comparativas, gráficos con datos reales y mapas.
-   - Esquema JSON estricto consumido por el sitio web estático (`site/data/latest.json` y `site/data/editions/YYYY-MM-DD.json`).
+### Código y Automatización
+- **`site/`** — Sitio web estático moderno (`index.html`, `styles.css`, `app.js`) y datos en `site/data/` (`latest.json`, `index.json` y archivo histórico `editions/YYYY-MM-DD.json`).
+- **`scripts/generar_edicion.mjs`** — Motor del Editor Jefe: lee en vivo `01-logica-editorial.md` y `02-skill-editor.md`, consulta la edición anterior, investiga con **Gemini API + Google Search Grounding**, valida imágenes HTTPS y publica de forma atómica.
+- **`scripts/validar_edicion.mjs`** — Validador de integridad estructural y verificación HTTP de imágenes (si la edición no pasa el control, aborta y preserva intacta la última edición válida).
+- **`.github/workflows/deploy-pages.yml`** — Publica automáticamente `site/` en **GitHub Pages** ante cada cambio en `main`.
+- **`.github/workflows/edicion-matutina.yml`** — Cron diario en la nube (`35 10 * * *` UTC = **07:35 AM hora Argentina**, lista antes de las **08:00 AM AR**) + botón manual *Run workflow*.
+
+---
+
+## Activación en GitHub (3 pasos)
+
+1. **Habilitar GitHub Pages:**
+   - Entrá a **Settings → Pages** en tu repositorio.
+   - En **Build and deployment → Source**, elegí **GitHub Actions**.
+   - Tu diario quedará publicado en `https://acarrica.github.io/diario/`.
+
+2. **Cargar tu API Key de Gemini:**
+   - Generá una clave en [Google AI Studio](https://aistudio.google.com/apikey).
+   - En tu repo, entrá a **Settings → Secrets and variables → Actions → New repository secret**.
+   - Nombre exacto: `GEMINI_API_KEY` y pegá tu clave.
+
+3. **Probar tu primera edición en vivo:**
+   - Entrá a la pestaña **Actions → Edición Matutina Automática (08:00 AM AR)**.
+   - Hacé clic en **Run workflow** (podés correrlo en cualquier momento desde el navegador o la app de GitHub).
+   - A partir de ahí, se ejecutará solo todas las mañanas para estar listo a las **08:00 AM AR**.
+
+---
+
+## Uso Local (opcional)
+
+```bash
+# Levantar vista previa local del sitio
+python3 -m http.server 8765 --directory site
+
+# Validar la edición actual
+node scripts/validar_edicion.mjs site/data/latest.json
+
+# Probar el motor de generación sin sobrescribir datos
+GEMINI_API_KEY="tu_clave" node scripts/generar_edicion.mjs --dry-run
+```

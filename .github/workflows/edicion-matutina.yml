@@ -1,0 +1,84 @@
+name: Edición Matutina Automática (08:00 AM AR)
+
+on:
+  schedule:
+    # 10:35 UTC = 07:35 AM hora de Argentina (UTC-3), dando margen para estar online antes de las 08:00 AM AR
+    - cron: "35 10 * * *"
+  workflow_dispatch:
+    inputs:
+      model:
+        description: "Modelo Gemini a utilizar (opcional)"
+        required: false
+        default: "gemini-2.5-flash"
+
+permissions:
+  contents: write
+  pages: write
+  id-token: write
+
+concurrency:
+  group: edicion-matutina
+  cancel-in-progress: false
+
+jobs:
+  generar-y-publicar:
+    name: Investigar noticias y actualizar edición
+    runs-on: ubuntu-latest
+    outputs:
+      published: ${{ steps.commit.outputs.published }}
+    steps:
+      - name: Checkout repositorio
+        uses: actions/checkout@v4
+
+      - name: Configurar Node.js 22
+        uses: actions/setup-node@v4
+        with:
+          node-version: "22"
+
+      - name: Generar y verificar edición del día con Gemini API
+        env:
+          GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
+          GEMINI_MODEL: ${{ inputs.model || 'gemini-2.5-flash' }}
+        run: node scripts/generar_edicion.mjs
+
+      - name: Verificación final de latest.json
+        run: node scripts/validar_edicion.mjs site/data/latest.json
+
+      - name: Guardar nueva edición en main
+        id: commit
+        run: |
+          git config user.name "El Primer Mate Bot"
+          git config user.email "github-actions[bot]@users.noreply.github.com"
+          git add site/data/
+          if git diff --cached --quiet; then
+            echo "published=false" >> "$GITHUB_OUTPUT"
+            echo "Sin cambios nuevos para commitear."
+          else
+            DATE_AR=$(TZ="America/Argentina/Buenos_Aires" date +%Y-%m-%d)
+            git commit -m "Edición matutina ${DATE_AR}"
+            git push
+            echo "published=true" >> "$GITHUB_OUTPUT"
+          fi
+
+  desplegar-pages:
+    name: Desplegar edición actualizada en GitHub Pages
+    needs: generar-y-publicar
+    environment:
+      name: github-pages
+      url: ${{ steps.deployment.outputs.page_url }}
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout repositorio actualizado
+        uses: actions/checkout@v4
+
+      - name: Configurar GitHub Pages
+        uses: actions/configure-pages@v5
+
+      - name: Empaquetar artefacto del sitio
+        uses: actions/upload-pages-artifact@v3
+        with:
+          path: site
+
+      - name: Desplegar en GitHub Pages
+        id: deployment
+        uses: actions/deploy-pages@v4
