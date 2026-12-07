@@ -1,0 +1,89 @@
+{
+  "edition_number": 141,
+  "is_sample_edition": true,
+  "date": "2026-12-06",
+  "published_at": "2026-12-06T08:00:00-03:00",
+  "timezone": "America/Argentina/Buenos_Aires",
+  "estimated_reading_minutes": {
+    "executive_summary": 2,
+    "full_edition": 5
+  },
+  "articles": [
+    {
+      "id": 1,
+      "category": "Economía e inversiones",
+      "title": "El Banco de Reserva de la India mantiene su tasa de referencia en 6,50% pero recorta encajes bancarios para sostener el crédito",
+      "executive_summary": "El comité de política monetaria en Bombay dejó sin cambios la tasa repo por undécima reunión consecutiva ante la inflación de alimentos, aunque redujo el coeficiente de efectivo en 50 puntos básicos para inyectar liquidez equivalente a USD 13.700 millones en el sistema financiero.",
+      "lead_source": {
+        "name": "The Hindu",
+        "url": "https://www.thehindu.com/business/Economy/"
+      },
+      "body": {
+        "what_happened": "Por cuatro votos contra dos, el Banco de Reserva de la India (RBI) conservó la tasa de interés de referencia en el 6,50%, pero redujo el requisito de encaje bancario (CRR) del 4,50% al 4,00% en dos tramos quincenales.",
+        "context": "La economía india desaceleró su crecimiento interanual al 5,4% en el último trimestre informado, el ritmo más moderado en siete trimestres, mientras la inflación minorista superó el techo de tolerancia del 6% impulsada por vegetales y aceites comestibles.",
+        "why_it_matters": "La combinación permite aliviar tensiones de liquidez interbancaria sin debilitar la rupia frente al dólar. Para la Argentina, la demanda india de aceite de soja y girasol continúa siendo el principal destino individual de subproductos oleaginosos."
+      },
+      "perspectives_dispute_note": null,
+      "perspectives": [],
+      "visual_data": {
+        "key_figures": [
+          {
+            "value": "6,50%",
+            "label": "Tasa repo oficial",
+            "context": "Sin cambios por decisión 4–2 del comité",
+            "source": "Reserve Bank of India"
+          },
+          {
+            "value": "4,00%",
+            "label": "Nuevo encaje bancario (CRR)",
+            "context": "Recorte de 50 puntos básicos para liberar liquidez",
+            "source": "Reserve Bank of India"
+          }
+        ],
+        "table": null,
+        "chart": null,
+        "map": null
+      },
+      "media": null,
+      "sources": [
+        {
+          "name": "Reserve Bank of India — Monetary Policy Statement",
+          "url": "https://www.rbi.org.in/"
+        },
+        {
+          "name": "The Hindu",
+          "url": "https://www.thehindu.com/business/Economy/"
+        }
+      ]
+    },
+    {
+      "id": 2,
+      "category": "Espacio y exploración espacial",
+      "title": "La misión europea Proba-3 lanzada por un cohete indio PSLV alcanza su órbita elíptica para simular eclipses solares artificiales",
+      "executive_summary": "Dos satélites de la Agencia Espacial Europea despegaron con éxito desde el centro espacial de Sriharikota a bordo de un lanzador de la agencia india ISRO. Comenzarán cuatro meses de calibración antes de volar en formación milimétrica para observar la corona solar interna.",
+      "lead_source": {
+        "name": "Agencia Espacial Europea (ESA)",
+        "url": "https://www.esa.int/Enabling_Support/Space_Engineering_Technology/Proba_Missions"
+      },
+      "body": {
+        "what_happened": "Un vehículo PSLV-XL de la Organización de Investigación Espacial de la India (ISRO) insertó el par de satélites Coronagraph y Occulter de la misión Proba-3 en una órbita altamente elíptica de 600 por 60.530 kilómetros alrededor de la Tierra.",
+        "context": "La corona interna del Sol es un millón de veces más tenue que el disco solar y desde la Tierra solo puede estudiarse durante pocos minutos en eclipses totales naturales. Proba-3 busca crear eclipses continuos de hasta seis horas por órbita haciendo que una nave proyecte una sombra exacta sobre la otra a 144 metros de distancia.",
+        "why_it_matters": "La inserción orbital está confirmada; el objetivo tecnológico pendiente para el primer semestre de 2027 es demostrar vuelo autónomo con precisión de un milímetro en el espacio profundo, lo que mejorará los modelos de tormentas geomagnéticas que afectan redes eléctricas y satélites."
+      },
+      "perspectives_dispute_note": null,
+      "perspectives": [],
+      "visual_data": null,
+      "media": null,
+      "sources": [
+        {
+          "name": "Agencia Espacial Europea (ESA)",
+          "url": "https://www.esa.int/"
+        },
+        {
+          "name": "ISRO — Indian Space Research Organisation",
+          "url": "https://www.isro.gov.in/"
+        }
+      ]
+    }
+  ]
+}

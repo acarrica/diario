@@ -1,0 +1,18 @@
+{
+  "editions": [
+    {
+      "date": "2026-12-07",
+      "edition_number": 142,
+      "article_count": 7,
+      "lead_headline": "La Unión Europea y China abren una mesa técnica para reemplazar aranceles a vehículos eléctricos",
+      "is_sample_edition": true
+    },
+    {
+      "date": "2026-12-06",
+      "edition_number": 141,
+      "article_count": 6,
+      "lead_headline": "El Banco de Reserva de la India mantiene su tasa de referencia y refuerza liquidez bancaria",
+      "is_sample_edition": true
+    }
+  ]
+}

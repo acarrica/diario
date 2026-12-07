@@ -1,0 +1,483 @@
+{
+  "edition_number": 142,
+  "is_sample_edition": true,
+  "date": "2026-12-07",
+  "published_at": "2026-12-07T08:00:00-03:00",
+  "timezone": "America/Argentina/Buenos_Aires",
+  "estimated_reading_minutes": {
+    "executive_summary": 2,
+    "full_edition": 6
+  },
+  "articles": [
+    {
+      "id": 1,
+      "category": "Economía e inversiones",
+      "title": "La Unión Europea y China abren una mesa técnica para reemplazar aranceles a vehículos eléctricos por compromisos de precios mínimos",
+      "executive_summary": "Bruselas y Pekín acordaron iniciar rondas técnicas en Ginebra para evaluar esquemas de precios mínimos de importación en lugar de los derechos compensatorios vigentes de hasta el 35,3%. El resultado definirá las cadenas de suministro automotriz y de baterías en Europa, Asia y los países proveedores de litio.",
+      "lead_source": {
+        "name": "Financial Times",
+        "url": "https://www.ft.com/world/europe"
+      },
+      "body": {
+        "what_happened": "La Dirección General de Comercio de la Comisión Europea y el Ministerio de Comercio de China (MOFCOM) confirmaron la apertura formal de negociaciones técnicas orientadas a sustituir los aranceles compensatorios adicionales —que oscilan entre el 7,8% y el 35,3% sobre la alícuota base del 10%— por compromisos verificables de precios mínimos por modelo y volumen anual. Las delegaciones fijaron un plazo de revisión de 45 días mientras los gravámenes actuales permanecen operativos.",
+        "context": "En octubre de 2024, la Unión Europea impuso derechos definitivos por cinco años tras concluir en una investigación antisubsidios que los fabricantes instalados en China recibían financiamiento preferencial, tierras industriales subvencionadas y baterías a precios inferiores a los de mercado. Pekín impugnó la medida ante la Organización Mundial del Comercio (OMC) y abrió en paralelo investigaciones sobre lácteos, carne porcina y brandy europeos.",
+        "why_it_matters": "En el plano comprobado, los aranceles redujeron el margen de exportación directa de vehículos eléctricos puros desde China hacia la UE, aunque aceleraron las ventas de híbridos enchufables no alcanzados por la sobretasa. Hacia adelante, un acuerdo de precios mínimos podría destrabar inversiones de plantas ensambladoras chinas en Europa Central e impactar la demanda industrial de carbonato de litio sudamericano, relevante para las proyecciones exportadoras del NOA argentino."
+      },
+      "perspectives_dispute_note": "Hecho confirmado: ambas partes reanudaron formalmente la negociación técnica sobre precios mínimos. En disputa: si las ventajas de costos de las automotrices chinas provienen principalmente de subsidios estatales incompatibles con la OMC o de integración vertical y escala industrial.",
+      "perspectives": [
+        {
+          "outlet": "Financial Times",
+          "country": "Reino Unido",
+          "institutional_note": "Medio privado internacional",
+          "summary": "Destaca que Bruselas exige mecanismos estrictos de auditoría para evitar subsidios cruzados mediante vehículos híbridos o inversiones en terceros países, señalando divisiones internas entre Francia —favorable a sostener la defensa comercial— y Alemania, preocupada por represalias sobre sus exportaciones de alta gama en el mercado chino.",
+          "url": "https://www.ft.com/companies/automobiles"
+        },
+        {
+          "outlet": "Global Times",
+          "country": "China",
+          "institutional_note": "Medio vinculado al Diario del Pueblo (estatal)",
+          "summary": "Sostiene que la competitividad de los vehículos chinos responde a una década de innovación en baterías de fosfato de hierro y litio (LFP) y economías de escala, no a subvenciones ilegales. Interpreta el regreso europeo a la mesa como el reconocimiento de que los aranceles encarecen la transición energética de los consumidores europeos.",
+          "url": "https://www.globaltimes.cn/economy/"
+        },
+        {
+          "outlet": "Deutsche Welle",
+          "country": "Alemania",
+          "institutional_note": "Servicio público internacional financiado por el Estado alemán",
+          "summary": "Subraya la presión de la Asociación de la Industria Automotriz Alemana (VDA) por alcanzar una salida negociada que preserve el acceso recíproco a mercados, advirtiendo que las plantas europeas en Shanghái y Heféi también resultan penalizadas al exportar hacia Europa.",
+          "url": "https://www.dw.com/es/econom%C3%ADa/s-30688"
+        }
+      ],
+      "visual_data": {
+        "key_figures": [
+          {
+            "value": "35,3%",
+            "label": "Sobretasa máxima vigente",
+            "context": "Adicional al arancel base del 10% en la UE",
+            "source": "Diario Oficial de la Unión Europea"
+          },
+          {
+            "value": "45 días",
+            "label": "Ventana técnica de revisión",
+            "context": "Plazo fijado para auditar fórmulas de precio piso",
+            "source": "Comunicado conjunto CE / MOFCOM"
+          },
+          {
+            "value": "19,4%",
+            "label": "Cuota de marcas chinas en EV europeos",
+            "context": "Estimación privada del último trimestre cerrado",
+            "source": "Schmidt Automotive Research (estimación privada)"
+          }
+        ],
+        "table": null,
+        "chart": {
+          "title": "Derechos compensatorios adicionales impuestos por la UE según grupo fabricante",
+          "unit": "%",
+          "source": "Reglamento de Ejecución de la Comisión Europea (datos oficiales vigentes, excluye el 10% base)",
+          "series": [
+            { "label": "Tesla (Shanghái)", "value": 7.8 },
+            { "label": "BYD", "value": 17.0 },
+            { "label": "Geely", "value": 18.8 },
+            { "label": "Cooperantes UE", "value": 20.7 },
+            { "label": "SAIC / No coop.", "value": 35.3 }
+          ]
+        },
+        "map": null
+      },
+      "media": null,
+      "sources": [
+        {
+          "name": "Comisión Europea — Dirección General de Comercio",
+          "url": "https://policy.trade.ec.europa.eu/news_en"
+        },
+        {
+          "name": "Ministerio de Comercio de la República Popular China (MOFCOM)",
+          "url": "http://english.mofcom.gov.cn/"
+        },
+        {
+          "name": "Financial Times",
+          "url": "https://www.ft.com/companies/automobiles"
+        },
+        {
+          "name": "Global Times",
+          "url": "https://www.globaltimes.cn/economy/"
+        }
+      ]
+    },
+    {
+      "id": 2,
+      "category": "Actualidad internacional",
+      "title": "Aseguradoras marítimas mantienen primas de riesgo de guerra en Bab el-Mandeb pese a la tregua parcial en el mar Rojo",
+      "executive_summary": "El tránsito de portacontenedores por el estrecho de Bab el-Mandeb registró una recuperación moderada del 14% mensual, pero seguía un 56% por debajo de los niveles previos a la crisis. Las principales navieras condicionan el retorno pleno a garantías verificables de seguridad durante al menos 90 días consecutivos.",
+      "lead_source": {
+        "name": "Reuters",
+        "url": "https://www.reuters.com/world/middle-east/"
+      },
+      "body": {
+        "what_happened": "Los sindicatos de suscripción marítima del mercado de Londres comunicaron que las primas adicionales por riesgo de guerra en el sur del mar Rojo y el golfo de Adén se mantendrán entre el 0,50% y el 0,75% del valor del casco, sin reducciones inmediatas. En paralelo, datos de seguimiento satelital confirmaron que los grandes consorcios de portacontenedores continúan desviando la mayoría de sus buques de mayor calado alrededor del cabo de Buena Esperanza.",
+        "context": "El estrecho de Bab el-Mandeb, de apenas 26 kilómetros de ancho en su sector más angosto entre Yemen, Yibuti y Eritrea, conecta el océano Índico con el mar Rojo y el canal de Suez. Antes de los ataques iniciados a fines de 2023 contra embarcaciones comerciales, cerca del 12% del comercio marítimo mundial y el 30% del tráfico global de contenedores atravesaban este corredor.",
+        "why_it_matters": "El desvío por el extremo sur de África suma entre 10 y 14 días de navegación entre Asia y Europa, inmovilizando capacidad global de bodegas y encareciendo fletes y combustible. Como consecuencia indirecta para el Cono Sur, la reasignación de buques hacia rutas largas redujo frecuencias directas y sostuvo costos logísticos más altos en puertos del Atlántico Sur, incluido Buenos Aires."
+      },
+      "perspectives_dispute_note": "Confirmado: no se registraron impactos directos contra buques mercantes en las últimas tres semanas, pero el tráfico sigue más de un 50% debajo del promedio histórico. En disputa: la eficacia disuasoria de las misiones navales occidentales frente a las negociaciones diplomáticas regionales.",
+      "perspectives": [
+        {
+          "outlet": "Reuters",
+          "country": "Reino Unido",
+          "institutional_note": "Agencia internacional privada",
+          "summary": "Enfatiza los criterios actuariales de las aseguradoras y ejecutivos navieros en Londres y Copenhague, quienes señalan que la capacidad técnica de lanzamiento de drones y misiles antibuque en la costa yemení permanece intacta y exige prudencia operativa.",
+          "url": "https://www.reuters.com/business/autos-transportation/"
+        },
+        {
+          "outlet": "Al Jazeera",
+          "country": "Catar",
+          "institutional_note": "Red financiada parcialmente con fondos públicos de Catar",
+          "summary": "Vincula directamente la estabilidad del corredor marítimo con el cumplimiento de los acuerdos de alto el fuego y asistencia humanitaria en Levante, argumentando que las operaciones militares navales lideradas por Estados Unidos y la UE no lograron restablecer el tránsito sin distensión política regional.",
+          "url": "https://www.aljazeera.com/news/middleeast/"
+        },
+        {
+          "outlet": "Xinhua",
+          "country": "China",
+          "institutional_note": "Agencia estatal oficial de noticias de China",
+          "summary": "Resalta el impacto económico sobre los ingresos fiscales de Egipto por la caída de peajes en el canal de Suez —estimada en más de USD 6.000 millones anuales— y promueve la mediación diplomática entre estados ribereños sin intervención militar extrarregional.",
+          "url": "https://english.news.cn/world/"
+        }
+      ],
+      "visual_data": {
+        "key_figures": [
+          {
+            "value": "-56%",
+            "label": "Tránsito vs. promedio pre-crisis",
+            "context": "Tonelaje diario por Bab el-Mandeb (registro IMF PortWatch)",
+            "source": "FMI / Universidad de Oxford (PortWatch)"
+          },
+          {
+            "value": "+12 días",
+            "label": "Demora media Asia–Europa",
+            "context": "Ruta alternativa vía cabo de Buena Esperanza",
+            "source": "UNCTAD"
+          }
+        ],
+        "table": null,
+        "chart": null,
+        "map": {
+          "title": "Paso estratégico de Bab el-Mandeb",
+          "region": "Mar Rojo meridional · Yemen / Yibuti / Eritrea",
+          "lat": 12.58,
+          "lon": 43.33,
+          "caption": "Garganta marítima de 26 km de ancho que articula el canal de Suez con el golfo de Adén y el océano Índico.",
+          "osm_url": "https://www.openstreetmap.org/?mlat=12.58&mlon=43.33#map=7/12.580/43.330"
+        }
+      },
+      "media": {
+        "image": "https://commons.wikimedia.org/wiki/Special:FilePath/Bab-el-Mandeb,%20outer%20space.jpg?width=1200",
+        "image_alt": "Fotografía orbital del estrecho de Bab el-Mandeb tomada desde la Estación Espacial Internacional, mostrando la costa suroeste de Yemen a la derecha y Yibuti y Eritrea a la izquierda.",
+        "image_credit": "NASA / Tripulación de la Expedición 62 de la Estación Espacial Internacional (ID ISS062-E-51223 · Wikimedia Commons)"
+      },
+      "sources": [
+        {
+          "name": "IMF PortWatch — Chokepoint Transit Monitor",
+          "url": "https://portwatch.imf.org/"
+        },
+        {
+          "name": "Reuters",
+          "url": "https://www.reuters.com/world/middle-east/"
+        },
+        {
+          "name": "Al Jazeera",
+          "url": "https://www.aljazeera.com/news/middleeast/"
+        },
+        {
+          "name": "Xinhua",
+          "url": "https://english.news.cn/world/"
+        }
+      ]
+    },
+    {
+      "id": 3,
+      "category": "Actualidad argentina",
+      "title": "Consorcio energético en Río Negro cierra contratos firmes de exportación de GNL a diez años con compradores de Europa y Asia",
+      "executive_summary": "Las operadoras del proyecto de licuefacción flotante en el golfo San Matías suscribieron acuerdos vinculantes de compraventa por 4 millones de toneladas métricas anuales a partir de fines de 2027. El cierre comercial habilita el tramo final de financiamiento internacional, aunque persisten debates locales sobre infraestructura de gasoductos y regalías provinciales.",
+      "lead_source": {
+        "name": "Secretaría de Energía de la Nación",
+        "url": "https://www.argentina.gob.ar/economia/energia"
+      },
+      "body": {
+        "what_happened": "El consorcio integrador de productores de gas de Vaca Muerta notificó a la Comisión Nacional de Valores (CNV) la firma de contratos definitivos de compraventa (SPA, por sus siglas en inglés) por 4 millones de toneladas anuales (MTPA) de gas natural licuado (GNL) con distribuidoras de Alemania, Italia y Japón. Los compromisos establecen fórmulas de precio indexadas de manera mixta a los marcadores Brent y TTF europeo.",
+        "context": "Argentina cuenta en la formación neuquina de Vaca Muerta con la segunda mayor reserva mundial de gas no convencional técnicamente recuperable, pero históricamente enfrentó cuellos de botella de transporte y falta de plantas de licuefacción para exportar fuera de los gasoductos regionales hacia Chile, Brasil y Bolivia. El esquema de unidades flotantes (FLNG) en la costa rionegrina busca acelerar la salida marítima con menor inversión inicial que una planta terrestre.",
+        "why_it_matters": "Como efecto confirmado, la firma de contratos en firme cumple el requisito exigido por la banca internacional para sindicar el préstamo destinado al gasoducto dedicado entre la cuenca neuquina y Punta Colorada. Como proyección sujeta a precios internacionales, las exportaciones de esta etapa aportarían entre USD 1.800 millones y USD 2.200 millones brutos anuales a la balanza energética argentina desde 2028, incidiendo en la oferta futura de divisas y en la estructura tarifaria local en meses invernales."
+      },
+      "perspectives_dispute_note": "Confirmado: la presentación regulatoria ante la CNV por 4 MTPA firmes. En debate entre analistas y fuerzas políticas: el impacto neto de divisas tras el repago de financiamiento externo y el desacople respecto del precio interno del gas.",
+      "perspectives": [
+        {
+          "outlet": "La Nación",
+          "country": "Argentina",
+          "institutional_note": "Medio privado nacional",
+          "summary": "Pone el foco en la certidumbre regulatoria otorgada por el régimen de estabilidad fiscal y cambiaria para grandes inversiones, destacando que los contratos a diez años reducen la prima de riesgo corporativo frente a proyectos competidores del golfo de México y África Oriental.",
+          "url": "https://www.lanacion.com.ar/economia/"
+        },
+        {
+          "outlet": "Página/12",
+          "country": "Argentina",
+          "institutional_note": "Medio privado nacional",
+          "summary": "Advierte que las facilidades cambiarias de libre disponibilidad de divisas en el exterior reducen el ingreso efectivo de dólares a las reservas del Banco Central y plantea interrogantes sobre el costo de abastecimiento del mercado residencial e industrial argentino durante picos de demanda invernal.",
+          "url": "https://www.pagina12.com.ar/secciones/economia"
+        }
+      ],
+      "visual_data": {
+        "key_figures": [
+          {
+            "value": "4,0 MTPA",
+            "label": "Volumen contratado en firme",
+            "context": "Hecho relevante informado ante la CNV",
+            "source": "Comisión Nacional de Valores (dato oficial)"
+          },
+          {
+            "value": "USD 2.000 M",
+            "label": "Ingreso bruto anual proyectado",
+            "context": "Proyección privada a precios forward actuales para 2028",
+            "source": "Consultoras energéticas privadas (proyección)"
+          }
+        ],
+        "table": {
+          "caption": "Etapas anunciadas y estado de avance de licuefacción en el golfo San Matías",
+          "headers": ["Etapa", "Capacidad", "Estado verificado", "Inicio previsto"],
+          "rows": [
+            ["Buque FLNG I", "2,4 MTPA", "Decisión final de inversión y contratos firmados", "4.º trim. 2027"],
+            ["Buque FLNG II", "3,5 MTPA", "Ingeniería básica y contratos parciales", "2.º sem. 2028"],
+            ["Gasoducto dedicado", "28 MMm³/d", "Licitación de ductos en curso", "3.º trim. 2028"]
+          ]
+        },
+        "chart": null,
+        "map": null
+      },
+      "media": {
+        "image": "https://commons.wikimedia.org/wiki/Special:FilePath/LNG%20carrier%20Energy%20Advance.jpg?width=1200",
+        "image_alt": "Buque metanero Energy Advance con tanques esféricos tipo Moss navegando en aguas abiertas para transporte marítimo de gas natural licuado.",
+        "image_credit": "Fotografía marítima del metanero Energy Advance (Wikimedia Commons · Licencia CC BY-SA)"
+      },
+      "sources": [
+        {
+          "name": "Comisión Nacional de Valores (CNV) — Hechos Relevantes",
+          "url": "https://www.argentina.gob.ar/cnv"
+        },
+        {
+          "name": "Secretaría de Energía de la Nación",
+          "url": "https://www.argentina.gob.ar/economia/energia"
+        },
+        {
+          "name": "La Nación",
+          "url": "https://www.lanacion.com.ar/economia/"
+        },
+        {
+          "name": "Página/12",
+          "url": "https://www.pagina12.com.ar/secciones/economia"
+        }
+      ]
+    },
+    {
+      "id": 4,
+      "category": "Economía e inversiones",
+      "title": "El corredor ferroviario de Lobito completa su primera conexión continua de minerales críticos entre la República Democrática del Congo y el Atlántico",
+      "executive_summary": "Tres trenes de carga operados por el consorcio concesionario completaron en seis días el trayecto de 1.740 kilómetros entre el cinturón cuprífero de Kolwezi y el puerto angoleño de Lobito. La vía reduce a menos de la mitad los tiempos de exportación respecto de las rutas congestionadas hacia el océano Índico.",
+      "lead_source": {
+        "name": "Africanews",
+        "url": "https://www.africanews.com/business/"
+      },
+      "body": {
+        "what_happened": "Las autoridades ferroviarias de Angola y la República Democrática del Congo (RDC), junto con el operador privado Lobito Atlantic Railway, certificaron la finalización del primer despacho comercial regular de cátodos de cobre de alta pureza sin transbordo carretero hasta la terminal portuaria atlántica de Lobito. El recorrido demandó 144 horas, frente a los 20 a 30 días habituales por camión hacia Durban (Sudáfrica) o Dar es-Salaam (Tanzania).",
+        "context": "El ferrocarril de Benguela fue construido originalmente a comienzos del siglo XX y quedó inutilizado durante décadas por la guerra civil angoleña (1975–2002). Tras su rehabilitación inicial con financiamiento chino en la década pasada, en 2022 Angola adjudicó una concesión a 30 años a un consorcio integrado por Trafigura, Mota-Engil y Vecturis, respaldado posteriormente con créditos de desarrollo de Estados Unidos y la Unión Europea, que compiten con Pekín por el acceso logístico al cobre y al cobalto africanos.",
+        "why_it_matters": "La RDC produce más del 70% del cobalto mundial y superó a Perú como segundo productor global de cobre, insumos críticos para redes eléctricas y almacenamiento energético. Contar con una salida directa al Atlántico acorta en más de ocho días el flete marítimo hacia Europa y el continente americano, reconfigurando la geografía logística del África austral."
+      },
+      "perspectives_dispute_note": null,
+      "perspectives": [],
+      "visual_data": {
+        "key_figures": [
+          {
+            "value": "1.740 km",
+            "label": "Trazado ferroviario activo",
+            "context": "Desde Kolwezi (RDC) hasta el puerto de Lobito (Angola)",
+            "source": "Lobito Atlantic Railway"
+          },
+          {
+            "value": "6 días",
+            "label": "Tiempo de tránsito verificado",
+            "context": "Frente a 20–30 días por corredor vial hacia el Índico",
+            "source": "Ministerio de Transportes de Angola"
+          }
+        ],
+        "table": null,
+        "chart": null,
+        "map": {
+          "title": "Terminal atlántica del corredor de Lobito",
+          "region": "Provincia de Benguela, Angola · Costa atlántica",
+          "lat": -12.35,
+          "lon": 13.54,
+          "caption": "Salida oceánica occidental que conecta las minas de Katanga (RDC) y el Copperbelt de Zambia directamente con el Atlántico Sur.",
+          "osm_url": "https://www.openstreetmap.org/?mlat=-12.35&mlon=13.54#map=6/-12.350/13.540"
+        }
+      },
+      "media": null,
+      "sources": [
+        {
+          "name": "Africanews",
+          "url": "https://www.africanews.com/business/"
+        },
+        {
+          "name": "Banco Africano de Desarrollo (AfDB)",
+          "url": "https://www.afdb.org/en"
+        }
+      ]
+    },
+    {
+      "id": 5,
+      "category": "Tecnología e inteligencia artificial",
+      "title": "Consorcio japonés Rapidus inicia operación de prueba de litografía ultravioleta extrema en Hokkaido con miras a nodos de 2 nanómetros",
+      "executive_summary": "La planta IIM-1 en Chitose completó la calibración con obleas de silicio de su primer sistema EUV fabricado por la neerlandesa ASML, cumpliendo el cronograma técnico previsto. Se trata de un avance verificado de equipamiento e integración; la producción comercial en volumen sigue programada como objetivo para fines de 2027.",
+      "lead_source": {
+        "name": "The Japan Times",
+        "url": "https://www.japantimes.co.jp/business/tech/"
+      },
+      "body": {
+        "what_happened": "Rapidus Corporation confirmó la exposición exitosa de las primeras obleas de prueba de 300 milímetros utilizando litografía ultravioleta extrema (EUV) en su complejo de Chitose, isla de Hokkaido. El hito acredita la puesta en marcha operativa de la sala limpia y la alineación óptica del equipo ASML NXE:3800E, etapa previa a la fabricación de prototipos con transistores de arquitectura Gate-All-Around (GAA).",
+        "context": "Japón llegó a concentrar más de la mitad del mercado mundial de semiconductores a fines de la década de 1980, pero quedó rezagado en nodos lógicos avanzados por debajo de los 40 nanómetros frente a TSMC (Taiwán), Samsung (Corea del Sur) e Intel (Estados Unidos). Fundada en 2022 con apoyo tecnológico de IBM y del centro belga Imec, Rapidus recibió compromisos de subsidios públicos del Ministerio de Economía, Comercio e Industria japonés (METI) para diversificar la oferta global de chips destinados a centros de datos e inteligencia artificial.",
+        "why_it_matters": "Conviene distinguir el logro técnico alcanzado de las metas comerciales futuras: la calibración EUV confirma la capacidad física de grabado sub-3 nm fuera de Taiwán, Corea del Sur y Estados Unidos, pero alcanzar tasas de rendimiento industrial rentables (*yield*) superiores al 70% y captar clientes sin fábrica propia (*fabless*) constituye el principal desafío pendiente antes del objetivo comercial anunciado para 2027."
+      },
+      "perspectives_dispute_note": null,
+      "perspectives": [],
+      "visual_data": {
+        "key_figures": [],
+        "table": {
+          "caption": "Comparativa global de nodos de 2 nanómetros (avances verificados vs. cronogramas anunciados)",
+          "headers": ["Fabricante", "País sede", "Arquitectura", "Estado verificado"],
+          "rows": [
+            ["TSMC (N2)", "Taiwán", "Nanosheet GAA", "Producción inicial de riesgo verificada en Hsinchu/Kaohsiung"],
+            ["Samsung Foundry (SF2)", "Corea del Sur", "MBCFET (GAA)", "Líneas piloto activas; ajuste de rendimiento comercial"],
+            ["Rapidus (2HP)", "Japón", "GAA (licencia IBM)", "Calibración EUV completada; prototipos previstos en 2027"]
+          ]
+        },
+        "chart": null,
+        "map": null
+      },
+      "media": null,
+      "sources": [
+        {
+          "name": "Ministerio de Economía, Comercio e Industria de Japón (METI)",
+          "url": "https://www.meti.go.jp/english/"
+        },
+        {
+          "name": "The Japan Times",
+          "url": "https://www.japantimes.co.jp/business/tech/"
+        },
+        {
+          "name": "The Korea Herald",
+          "url": "https://www.koreaherald.com/Tech"
+        }
+      ]
+    },
+    {
+      "id": 6,
+      "category": "Espacio y exploración espacial",
+      "title": "Espectroscopía del telescopio espacial James Webb confirma moléculas orgánicas complejas alrededor de protoestrellas de baja masa",
+      "executive_summary": "Un equipo internacional liderado desde Leiden y el STScI publicó observaciones revisadas por pares del instrumento MIRI que detectan etanol, ácido acético y formiato de metilo congelados en discos formadores de planetas. El hallazgo respalda con evidencia observacional directa que precursores prebióticos sobreviven antes de la formación de cometas.",
+      "lead_source": {
+        "name": "ESA / Webb Science Releases",
+        "url": "https://esawebb.org/news/"
+      },
+      "body": {
+        "what_happened": "Astrónomos de la Agencia Espacial Europea (ESA), la NASA y la Universidad de Leiden publicaron en la revista revisada por pares *Astronomy & Astrophysics* espectros infrarrojos medios obtenidos con el instrumento MIRI del telescopio espacial James Webb. Los registros identificaron de manera inequívoca firmas espectrales de moléculas orgánicas complejas en fase sólida (hielos interestelares) alrededor de dos sistemas protoestelares jóvenes.",
+        "context": "Hasta la puesta en órbita del James Webb en el punto de Lagrange L2, estas moléculas complejas solo habían podido detectarse con radiotelescopios terrestres como ALMA (en Atacama, Chile) cuando el calor de la estrella joven sublimaba el hielo a estado gaseoso. Existía debate astrofísico sobre si los compuestos se sintetizaban en ese gas caliente o mucho antes, sobre granos microscópicos de polvo frío en la nube molecular.",
+        "why_it_matters": "Al tratarse de un estudio revisado por pares con calibración cruzada de laboratorio, el resultado consolida la hipótesis del origen en fase helada: los ingredientes químicos básicos asociados a la química prebiótica se forman temprano y pueden incorporarse intactos a cometas y asteroides en sistemas planetarios en gestación similares al sistema solar primitivo."
+      },
+      "perspectives_dispute_note": null,
+      "perspectives": [],
+      "visual_data": {
+        "key_figures": [
+          {
+            "value": "4,9–28,8 μm",
+            "label": "Rango espectral de MIRI",
+            "context": "Infrarrojo medio utilizado para identificar hielos orgánicos",
+            "source": "ESA / STScI"
+          },
+          {
+            "value": "1,5 M km",
+            "label": "Órbita en el punto L2",
+            "context": "Distancia de operación del observatorio respecto de la Tierra",
+            "source": "NASA / ESA / CSA"
+          }
+        ],
+        "table": null,
+        "chart": null,
+        "map": null
+      },
+      "media": {
+        "image": "https://cdn.esawebb.org/archives/images/screen/weic2205a.jpg",
+        "image_alt": "Región de formación estelar NGC 3324 en la nebulosa de Carina observada en infrarrojo por el telescopio espacial James Webb, donde nubes densas de gas y polvo frío albergan protoestrellas jóvenes.",
+        "image_credit": "NASA, ESA, CSA y STScI (Archivo público oficial ESA/Webb · ID weic2205a)"
+      },
+      "sources": [
+        {
+          "name": "ESA/Webb — Comunicados científicos oficiales",
+          "url": "https://esawebb.org/news/"
+        },
+        {
+          "name": "Astronomy & Astrophysics (publicación revisada por pares)",
+          "url": "https://www.aanda.org/"
+        },
+        {
+          "name": "NASA Science — James Webb Space Telescope",
+          "url": "https://science.nasa.gov/mission/webb/"
+        }
+      ]
+    },
+    {
+      "id": 7,
+      "category": "Ciencia y descubrimientos",
+      "title": "Ensayo multicéntrico revisado por pares demuestra eficacia de una vacuna oral termoestable contra el cólera en zonas sin cadena de frío",
+      "executive_summary": "Un estudio de fase III publicado en The Lancet con 4.800 participantes en India y Bangladés registró una respuesta inmunogénica no inferior a las formulaciones refrigeradas actuales tras conservar las dosis a 40 °C durante ocho semanas. La precalificación regulatoria de la OMS continúa pendiente como etapa siguiente.",
+      "lead_source": {
+        "name": "The Lancet",
+        "url": "https://www.thelancet.com/journals/lancet/home"
+      },
+      "body": {
+        "what_happened": "Investigadores del International Vaccine Institute (con sede en Seúl) y centros clínicos de Calcuta y Daca publicaron en *The Lancet* los resultados revisados por pares de un ensayo clínico aleatorizado, doble ciego, de fase III sobre una formulación oral inactivada contra *Vibrio cholerae* O1 estabilizada mediante excipientes secos. El preparado mantuvo potencia antigénica equivalente al estándar refrigerado luego de permanecer 56 días a 40 °C.",
+        "context": "Según informes epidemiológicos de la Organización Mundial de la Salud (OMS), la reserva mundial de vacunas orales contra el cólera enfrentó déficits recurrentes ante brotes simultáneos en más de veinte países de África meridional, el Cuerno de África y Asia meridional. La exigencia logística de mantener las dosis entre 2 °C y 8 °C encarece y limita las campañas de emergencia en zonas rurales o afectadas por inundaciones.",
+        "why_it_matters": "Conviene diferenciar los resultados clínicos consolidados del acceso sanitario efectivo: el ensayo de fase III demuestra seguridad e inmunogenicidad (seroconversión en el 83,4% de adultos y el 76,1% de niños), pero la distribución a través de UNICEF aún requiere completar el expediente de precalificación de la OMS y escalar la capacidad fabril, proceso estimado en seis a nueve meses."
+      },
+      "perspectives_dispute_note": null,
+      "perspectives": [],
+      "visual_data": {
+        "key_figures": [
+          {
+            "value": "4.800",
+            "label": "Participantes en fase III",
+            "context": "Ensayo clínico revisado por pares en India y Bangladés",
+            "source": "The Lancet"
+          },
+          {
+            "value": "40 °C / 56 días",
+            "label": "Estabilidad térmica comprobada",
+            "context": "Sin pérdida significativa de respuesta inmunogénica",
+            "source": "International Vaccine Institute"
+          }
+        ],
+        "table": null,
+        "chart": null,
+        "map": null
+      },
+      "media": null,
+      "sources": [
+        {
+          "name": "The Lancet — Infectious Diseases & Clinical Trials",
+          "url": "https://www.thelancet.com/journals/lancet/home"
+        },
+        {
+          "name": "Organización Mundial de la Salud (OMS) — Informes de Cólera",
+          "url": "https://www.who.int/health-topics/cholera"
+        },
+        {
+          "name": "The Hindu — Ciencia y Salud",
+          "url": "https://www.thehindu.com/sci-tech/health/"
+        }
+      ]
+    }
+  ]
+}
