@@ -7,7 +7,7 @@
  *
  * Variables de entorno:
  *   GEMINI_API_KEY (obligatoria)
- *   GEMINI_MODEL   (opcional, default: gemini-2.5-flash)
+ *   GEMINI_MODEL   (opcional, default: gemini-3.5-flash-lite)
  *
  * Flags:
  *   --dry-run      Genera y valida sin sobrescribir archivos en site/data/
@@ -24,7 +24,7 @@ const DATA_DIR = path.join(ROOT_DIR, "site", "data");
 const EDITIONS_DIR = path.join(DATA_DIR, "editions");
 
 const GEMINI_API_KEY = process.env.GEMINI_API_KEY;
-const GEMINI_MODEL = process.env.GEMINI_MODEL || "gemini-2.5-flash";
+const GEMINI_MODEL = process.env.GEMINI_MODEL || "gemini-3.5-flash-lite";
 const DRY_RUN = process.argv.includes("--dry-run");
 
 function getArgentinaNow() {

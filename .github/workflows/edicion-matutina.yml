@@ -9,7 +9,7 @@ on:
       model:
         description: "Modelo Gemini a utilizar (opcional)"
         required: false
-        default: "gemini-2.5-flash"
+        default: "gemini-3.5-flash-lite"
 
 permissions:
   contents: write
@@ -38,7 +38,7 @@ jobs:
       - name: Generar y verificar edición del día con Gemini API
         env:
           GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
-          GEMINI_MODEL: ${{ inputs.model || 'gemini-2.5-flash' }}
+          GEMINI_MODEL: ${{ inputs.model || 'gemini-3.5-flash-lite' }}
         run: node scripts/generar_edicion.mjs
 
       - name: Verificación final de latest.json
